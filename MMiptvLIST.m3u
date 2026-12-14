@@ -45,58 +45,58 @@ https://d287776cjxyfeq.cloudfront.net/out/v1/08823cd7fba74508a5a577fd51dc41f6/in
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/RTL-2022.png" group-title="TVprogramme", RTL
-https://s6.hopslan.com/rtltt/index.m3u8
+https://s5.hopslan.com/RTL0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/RTL2.png" group-title="TVprogramme", RTL ZWEI
-https://s6.hopslan.com/rtl2q/index.m3u8
+https://s5.hopslan.com/RTL20/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/Toggo-und-RTLsuper.png" group-title="TVprogramme", TOGGO UND RTL SUPER
-https://s6.hopslan.com/superX/index.m3u8
+https://s2.hopslan.com/SUPER0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/NITRO.png" group-title="TVprogramme", NITRO
-https://s6.hopslan.com/nitro1/index.m3u8
+https://s2.hopslan.com/NITRO0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/Comedy-Central.png" group-title="TVprogramme", Comedy Central
-https://s6.hopslan.com/vivaX/index.m3u8
+https://s5.hopslan.com/VIVA0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/VOX.png" group-title="TVprogramme", VOX
-https://s6.hopslan.com/voxz/index.m3u8
+https://s5.hopslan.com/VOX0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/N-TV.png" group-title="TVprogramme", n-tv
-https://s6.hopslan.com/ntvX/index.m3u8
+https://s2.hopslan.com/NTVO/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/TELE5.png" group-title="TVprogramme", TELE 5
-https://s6.hopslan.com/tele5X/index.m3u8
+https://s2.hopslan.com/TELE50/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/PRO7.png" group-title="TVprogramme", PRO 7
-https://s6.hopslan.com/pro7z/index.m3u8
+https://s2.hopslan.com/PRO70/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/PRO7MAXX.png" group-title="TVprogramme", PRO 7 MAXX
-https://s6.hopslan.com/pro7maxxX/index.m3u8
+https://s2.hopslan.com/PRO7MAXX0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/SAT1.png" group-title="TVprogramme", SAT.1
-https://s6.hopslan.com/sat1z/index.m3u8
+https://s2.hopslan.com/SAT10/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/SAT1GOLD.png" group-title="TVprogramme", SAT.1 GOLD
-https://s6.hopslan.com/goldX/index.m3u8
+https://s5.hopslan.com/SAT1GOLD0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/DMAX.png" group-title="TVprogramme", DMAX
-https://s6.hopslan.com/dmaxX/index.m3u8
+https://s2.hopslan.com/DMAX0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/TLC.png" group-title="TVprogramme", TLC
-https://stream.livestreamde.com/live/tlc.m3u8
+https://s2.hopslan.com/TLC0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/SIXX.png" group-title="TVprogramme", SIXX
-https://s6.hopslan.com/sixX/index.m3u8
+https://s2.hopslan.com/SIXX0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/DisneyChannel.png" group-title="TVprogramme", Disney Channel
-https://s6.hopslan.com/disneyX/index.m3u8
+https://s2.hopslan.com/DISNEY0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/KABEL1.png" group-title="TVprogramme", KABEL 1
-https://s6.hopslan.com/kabel1z/index.m3u8
+https://s2.hopslan.com/KABEL10/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/KABEL1DOKU.png" group-title="TVprogramme", KABEL 1 DOKU
-https://s6.hopslan.com/dokuX/index.m3u8
+https://s2.hopslan.com/DOKU0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/ORF1.png" group-title="TVprogramme", ORF1
 https://s2.hopslan.com/ORF10/rewind-150.m3u8
@@ -108,7 +108,7 @@ https://stream.livestreamde.com/live/orf2.m3u8
 https://s6.hopslan.com/orf3/index.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/ServusTV.png" group-title="TVprogramme", Servus TV
-https://stream.livestreamde.com/live/servus.m3u8
+https://s2.hopslan.com/SERVUSTV0/rewind-150.m3u8
 
 #EXTINF:0 tvg-logo="https://img.webme.com/pic/m/mmdigitalworld/ATV.png" group-title="TVprogramme", ATV
 https://stream.livestreamde.com/live/atv.m3u8
